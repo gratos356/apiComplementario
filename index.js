@@ -5,7 +5,7 @@ import pqrsRoutes from './router/pqrs.router.js';
 const app = express();
 const PORT = 3000;
 
-// Middlewares necesarios para entender JSON en las peticiones del cliente
+
 app.use(express.json());
 
 // Ruta base para el módulo PQRS
